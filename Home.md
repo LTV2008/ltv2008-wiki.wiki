@@ -1,1 +1,2 @@
-Welcome to the ltv2008-wiki wiki!
+Welcome to the LTV2008 wiki!
+[Enter through here](https://github.com/LTV2008/ltv2008-wiki/wiki/Main-Page)
