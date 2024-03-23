@@ -1,5 +1,5 @@
 # Welcome to the LTV2008 wiki!
-content coming soon.
+[Characters](https://github.com/LTV2008/ltv2008-wiki/wiki/Characters)
 
 
 
