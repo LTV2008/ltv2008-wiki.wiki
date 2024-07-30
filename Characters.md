@@ -2,5 +2,8 @@
 <br>
 <br>
 # Characters
-## Select a page.
-_Content Coming soon_
+## Main Characters
+
+## Sub Characters
+
+## Old Characters
